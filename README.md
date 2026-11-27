@@ -13,7 +13,7 @@ This repository is organized into two folders:
 cd backend
 python -m venv .venv
 # Windows PowerShell:
-.venv\\Scripts\\Activate.ps1
+.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 pytest -v
 python run_acceptance.py
